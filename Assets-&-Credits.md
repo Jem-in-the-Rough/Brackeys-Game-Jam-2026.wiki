@@ -29,7 +29,7 @@ Create `Assets/Credits.txt` for executable builds:
 Team:
 * Programming: [@jdupretENSI](https://github.com/jdupretENSI), [@Attom777](https://github.com/Attom777)
 * Art: [@OpalyAssia](https://github.com/OpalyAssia), [@Neil-Areski](https://github.com/Neil-Areski)
-* Sound: `<add people>`
+* Sound: [@nathan-granes](https://github.com/nathan-granes)
 * Game Design: `<add people>`
 
 Assets:
