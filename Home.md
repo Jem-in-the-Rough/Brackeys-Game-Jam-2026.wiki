@@ -22,5 +22,5 @@ Welcome to our **Game Jam project documentation**. Everything you need to collab
 |------|------|------------------|
 | Dev | [@jdupretENSI](https://github.com/jdupretENSI), [@Attom777](https://github.com/Attom777) | Core systems, builds |
 | Art | [@OpalyAssia](https://github.com/OpalyAssia), [@Neil-Areski](https://github.com/Neil-Areski) | Sprites, UI |
-| Game Design | `<add people>` | Sprites, UI |
-| Sound | `<add people>` | Wwise + audio |
+| Game Design | `<add people>` | Pitch, core loop, references, scope control |
+| Sound | [@nathan-granes](https://github.com/nathan-granes) | Wwise + audio |
