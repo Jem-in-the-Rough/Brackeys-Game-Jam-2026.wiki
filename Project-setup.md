@@ -17,7 +17,7 @@
 1. Install **Git** and a client.
 2. Clone the repository:
 ```bash
-git clone https://github.com/ORG/REPO_NAME.git
+git clone https://github.com/jdupretENSI/Brackeys-Game-Jam-2026
 ```
 3. Open the project in Unity Hub:
    * Open > Add project from disk
