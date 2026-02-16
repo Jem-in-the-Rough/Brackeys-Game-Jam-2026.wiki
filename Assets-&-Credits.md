@@ -30,7 +30,7 @@ Team:
 * Programming: [@jdupretENSI](https://github.com/jdupretENSI), [@Attom777](https://github.com/Attom777)
 * Art: [@OpalyAssia](https://github.com/OpalyAssia), [@Neil-Areski](https://github.com/Neil-Areski)
 * Sound: [@nathan-granes](https://github.com/nathan-granes)
-* Game Design: `<add people>`
+* Game Design: [@Sombrevent](https://github.com/Sombrevent)
 
 Assets:
 * `<to define>`
