@@ -6,9 +6,9 @@
 > everyone must use exactly the same Unity version to avoid compatibility issues.
 
 - Unity version: `6000.3.8f1`
-- Main target platform: `<to define in Discord>`
-- Scripting backend: `<to define in Discord>`
-- Render pipeline: `<to define in Discord>`
+- Main target platform: `WebGL`
+- Scripting backend: `IL2CPP`
+- Render pipeline: `URP`
 
 ***
 
