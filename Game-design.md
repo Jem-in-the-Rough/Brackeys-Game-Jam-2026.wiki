@@ -8,7 +8,9 @@ This page is dediated to the overall vision of the game, the core mechanics, and
 
 ***
 
-[Link to the GGD](https://www.canva.com/design/DAHBhIBZknQ/-nKQKW5Y6efK5QZOoDTLEA/edit)
+## Game Design Document
+
+[Link to the canva project](https://www.canva.com/design/DAHBhIBZknQ/-nKQKW5Y6efK5QZOoDTLEA/edit)
 
 <!--
 ## Pitch & Theme
