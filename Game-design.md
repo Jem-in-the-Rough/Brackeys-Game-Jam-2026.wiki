@@ -1,6 +1,6 @@
 # Game Design
 
-This page describes the overall vision of the game, the core mechanics, and the main references we use during the game jam.
+This page is dediated to the overall vision of the game, the core mechanics, and the main references we use during the game jam.
 
 > [!IMPORTANT]  
 > **Everyone read this page first** before coding or designing anything.  
@@ -8,6 +8,9 @@ This page describes the overall vision of the game, the core mechanics, and the 
 
 ***
 
+[Link to the GGD](https://www.canva.com/design/DAHBhIBZknQ/-nKQKW5Y6efK5QZOoDTLEA/edit)
+
+<!--
 ## Pitch & Theme
 
 ### One-sentence pitch
@@ -69,3 +72,4 @@ This page describes the overall vision of the game, the core mechanics, and the 
 ### Audio references
 
 `<to decide in Discord>`
+-->
